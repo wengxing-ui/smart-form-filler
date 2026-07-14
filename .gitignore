@@ -1,0 +1,26 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Package managers
+node_modules/
+package-lock.json
+
+# Build output
+dist/
+build/
+
+# Env files
+.env
+.env.local
+.env.production
+
+# Claude
+.claude/settings.local.json

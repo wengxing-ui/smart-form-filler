@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "智能表单填充器",
+  "version": "1.0.0",
+  "description": "测试人员专用：一键为表单填入逼真的业务测试数据",
+  "permissions": ["storage", "contextMenus", "scripting", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "trigger-fill": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+F",
+        "mac": "Command+Shift+F"
+      },
+      "description": "触发智能填充"
+    }
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "智能表单填充"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
